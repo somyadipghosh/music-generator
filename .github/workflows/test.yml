@@ -1,0 +1,42 @@
+name: Tests
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ['3.8', '3.9', '3.10', '3.11']
+
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Verify imports
+      run: |
+        python -c "import tensorflow; print('TensorFlow:', tensorflow.__version__)"
+        python -c "import music21; print('Music21: OK')"
+        python -c "from music_generator import MusicGenerator; print('MusicGenerator: OK')"
+    
+    - name: Run demo test
+      run: |
+        python demo.py
+    
+    - name: Check output files
+      run: |
+        python -c "import os; assert os.path.exists('output/demo_melody.mid'), 'Demo melody not created'"

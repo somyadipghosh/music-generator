@@ -1,0 +1,5 @@
+tensorflow>=2.20.0
+numpy>=1.24.0
+music21>=9.1.0
+matplotlib>=3.8.0
+IPython>=8.12.0

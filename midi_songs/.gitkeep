@@ -1,0 +1,2 @@
+# This file ensures the midi_songs directory is tracked by git
+# even when it's empty. Add your MIDI training files here.

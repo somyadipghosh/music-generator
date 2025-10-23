@@ -1,0 +1,184 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+# Distribution / Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================
+# Project Specific
+# ================================
+
+# Training Data (keep structure, ignore files)
+midi_songs/*.mid
+midi_songs/*.midi
+!midi_songs/.gitkeep
+
+# Processed Data
+data/notes
+data/*.pkl
+data/*.npy
+!data/.gitkeep
+
+# Model Files
+models/*.keras
+models/*.h5
+models/*.weights
+models/*.pb
+!models/.gitkeep
+
+# Generated Output
+output/*.mid
+output/*.midi
+output/*.png
+output/*.jpg
+!output/.gitkeep
+
+# ================================
+# Development Tools
+# ================================
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ================================
+# Operating Systems
+# ================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ================================
+# Jupyter Notebook
+# ================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# ================================
+# Logs and Databases
+# ================================
+*.log
+*.sql
+*.sqlite
+*.db
+
+# ================================
+# Testing
+# ================================
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# ================================
+# Documentation
+# ================================
+docs/_build/
+site/
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.local
+.env.*.local
+
+# ================================
+# Temporary Files
+# ================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# ================================
+# Git
+# ================================
+*.orig
+
+# ================================
+# CI/CD
+# ================================
+.github/workflows/*.log
